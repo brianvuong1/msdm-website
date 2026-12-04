@@ -39,30 +39,46 @@ The intended audience is a marketing manager, recruiter, client, or portfolio ow
 
 The website uses a GA4 web data stream connected to the Netlify URL. GA4 collects basic page and engagement information after the tracking code is included in the rendered website and the updated `_site` folder is deployed.
 
-The first reporting period will be used as a baseline. I will review the data after the website has been available long enough to collect visits and will document the date range used for the analysis.
+The first reporting period is used as a baseline. The reporting window shown in Google Analytics is November 27–December 3, 2026.
 
-## Planned analysis
+## Initial baseline findings
 
-The analysis will include:
+During the initial reporting period, the website recorded 10 active users, 35 events, and 11 views. Nine active users were located in the United States. The website recorded 10 direct sessions, which suggests that most visitors arrived through a direct link or by entering the website address rather than through search or a referral source.
+
+The page report showed that the Home page received the most views, followed by the portfolio page and the Resume page. No key events were recorded during this period.
+
+| Metric | Result |
+|---|---:|
+| Active users | 10 |
+| Events | 35 |
+| Views | 11 |
+| Active users in the United States | 9 |
+| Direct sessions | 10 |
+| Key events | 0 |
+
+These results provide an early baseline for the portfolio website. The data suggest that visitors are reaching the site and viewing more than one page, but the sample is too small to support broad conclusions about long-term audience behavior.
+
+## Analysis summary
+
+The initial analysis includes:
 
 - A summary of total users and sessions
 - A comparison of traffic sources
 - A ranking of the most-viewed pages
 - A review of engagement rate and average engagement time
 - A review of navigation between the Home, Digital Marketing, Marketing Analytics, Website Traffic, Presentation, and Resume pages
-- Limitations caused by small sample size or incomplete tracking
+- Limitations caused by the small sample size and early stage of the website
 
 ## Interpretation and limitations
 
 Website traffic should not be evaluated only by volume. A small number of visitors may still provide useful information about which pages are clear and engaging, while a large number of visitors does not automatically mean the website is achieving its purpose.
 
-The analysis will not claim that one page or channel caused a result without enough evidence. Results may be affected by the website being new, limited promotion, repeated visits by the site owner, and differences between users who arrive from search, direct links, or social sharing.
+The analysis does not claim that one page or channel caused a result because there is not enough evidence for causal conclusions. Results may be affected by the website being new, limited promotion, repeated visits by the site owner, and differences between users who arrive from search, direct links, or social sharing. The zero key-event result may also reflect that no key events have been configured for this student portfolio rather than an absence of visitor interest.
 
 ## Next steps
 
-1. Confirm that the GA4 tag is working in the Realtime report.
-2. Allow the website to collect an initial baseline period.
-3. Review users, sessions, acquisition, page views, and engagement.
+1. Continue collecting data as the portfolio is shared with its intended audience.
+2. Compare future reporting periods with this initial baseline.
+3. Consider configuring key events for meaningful portfolio actions if needed.
 4. Identify pages that need clearer navigation or stronger calls to action.
-5. Update this page with dated findings and screenshots or tables when sufficient data are available.
 

@@ -74,28 +74,35 @@
     "href": "website-traffic.html#measurement-plan",
     "title": "Website Traffic Analytics",
     "section": "Measurement plan",
-    "text": "Measurement plan\nThe website uses a GA4 web data stream connected to the Netlify URL. GA4 collects basic page and engagement information after the tracking code is included in the rendered website and the updated _site folder is deployed.\nThe first reporting period will be used as a baseline. I will review the data after the website has been available long enough to collect visits and will document the date range used for the analysis."
+    "text": "Measurement plan\nThe website uses a GA4 web data stream connected to the Netlify URL. GA4 collects basic page and engagement information after the tracking code is included in the rendered website and the updated _site folder is deployed.\nThe first reporting period is used as a baseline. The reporting window shown in Google Analytics is November 27–December 3, 2026."
   },
   {
-    "objectID": "website-traffic.html#planned-analysis",
-    "href": "website-traffic.html#planned-analysis",
+    "objectID": "website-traffic.html#initial-baseline-findings",
+    "href": "website-traffic.html#initial-baseline-findings",
     "title": "Website Traffic Analytics",
-    "section": "Planned analysis",
-    "text": "Planned analysis\nThe analysis will include:\n\nA summary of total users and sessions\nA comparison of traffic sources\nA ranking of the most-viewed pages\nA review of engagement rate and average engagement time\nA review of navigation between the Home, Digital Marketing, Marketing Analytics, Website Traffic, Presentation, and Resume pages\nLimitations caused by small sample size or incomplete tracking"
+    "section": "Initial baseline findings",
+    "text": "Initial baseline findings\nDuring the initial reporting period, the website recorded 10 active users, 35 events, and 11 views. Nine active users were located in the United States. The website recorded 10 direct sessions, which suggests that most visitors arrived through a direct link or by entering the website address rather than through search or a referral source.\nThe page report showed that the Home page received the most views, followed by the portfolio page and the Resume page. No key events were recorded during this period.\n\n\n\nMetric\nResult\n\n\n\n\nActive users\n10\n\n\nEvents\n35\n\n\nViews\n11\n\n\nActive users in the United States\n9\n\n\nDirect sessions\n10\n\n\nKey events\n0\n\n\n\nThese results provide an early baseline for the portfolio website. The data suggest that visitors are reaching the site and viewing more than one page, but the sample is too small to support broad conclusions about long-term audience behavior."
+  },
+  {
+    "objectID": "website-traffic.html#analysis-summary",
+    "href": "website-traffic.html#analysis-summary",
+    "title": "Website Traffic Analytics",
+    "section": "Analysis summary",
+    "text": "Analysis summary\nThe initial analysis includes:\n\nA summary of total users and sessions\nA comparison of traffic sources\nA ranking of the most-viewed pages\nA review of engagement rate and average engagement time\nA review of navigation between the Home, Digital Marketing, Marketing Analytics, Website Traffic, Presentation, and Resume pages\nLimitations caused by the small sample size and early stage of the website"
   },
   {
     "objectID": "website-traffic.html#interpretation-and-limitations",
     "href": "website-traffic.html#interpretation-and-limitations",
     "title": "Website Traffic Analytics",
     "section": "Interpretation and limitations",
-    "text": "Interpretation and limitations\nWebsite traffic should not be evaluated only by volume. A small number of visitors may still provide useful information about which pages are clear and engaging, while a large number of visitors does not automatically mean the website is achieving its purpose.\nThe analysis will not claim that one page or channel caused a result without enough evidence. Results may be affected by the website being new, limited promotion, repeated visits by the site owner, and differences between users who arrive from search, direct links, or social sharing."
+    "text": "Interpretation and limitations\nWebsite traffic should not be evaluated only by volume. A small number of visitors may still provide useful information about which pages are clear and engaging, while a large number of visitors does not automatically mean the website is achieving its purpose.\nThe analysis does not claim that one page or channel caused a result because there is not enough evidence for causal conclusions. Results may be affected by the website being new, limited promotion, repeated visits by the site owner, and differences between users who arrive from search, direct links, or social sharing. The zero key-event result may also reflect that no key events have been configured for this student portfolio rather than an absence of visitor interest."
   },
   {
     "objectID": "website-traffic.html#next-steps",
     "href": "website-traffic.html#next-steps",
     "title": "Website Traffic Analytics",
     "section": "Next steps",
-    "text": "Next steps\n\nConfirm that the GA4 tag is working in the Realtime report.\nAllow the website to collect an initial baseline period.\nReview users, sessions, acquisition, page views, and engagement.\nIdentify pages that need clearer navigation or stronger calls to action.\nUpdate this page with dated findings and screenshots or tables when sufficient data are available."
+    "text": "Next steps\n\nContinue collecting data as the portfolio is shared with its intended audience.\nCompare future reporting periods with this initial baseline.\nConsider configuring key events for meaningful portfolio actions if needed.\nIdentify pages that need clearer navigation or stronger calls to action."
   },
   {
     "objectID": "digital-marketing.html",
@@ -144,7 +151,7 @@
     "href": "index.html",
     "title": "Brian Vuong",
     "section": "",
-    "text": "Digital Marketing Portfolio\n\n\n\nI am a digital marketing professional who combines a graphic design background with hands-on experience in marketing analytics. I use research, strategy, data, and creative communication to help organizations make better digital decisions.\n\nView my resume Contact me\n\n\n\n\nBV Digital marketingand analytics"
+    "text": "Digital Marketing Portfolio\n\n\n\nI am a digital marketing professional who combines a graphic design background with hands-on experience in marketing analytics. I use research, strategy, data, and creative communication to help organizations make better digital decisions.\n\nView my resume\n\n\n\n\nBV Digital marketingand analytics"
   },
   {
     "objectID": "index.html#about-me",

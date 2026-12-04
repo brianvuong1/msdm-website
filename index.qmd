@@ -14,7 +14,6 @@ I am a digital marketing professional who combines a graphic design background w
 
 <div class="hero-actions">
 <a class="btn btn-primary" href="resume.qmd">View my resume</a>
-<a class="btn btn-secondary" href="mailto:helloworkbrian@gmail.com">Contact me</a>
 </div>
 :::
 
