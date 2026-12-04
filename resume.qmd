@@ -1,0 +1,70 @@
+---
+title: "Resume"
+subtitle: "Brian Vuong | Digital Marketing and Brand Design"
+---
+
+## Professional summary
+
+Digital marketing professional blending a graphic design background with hands-on analytics experience in Google Analytics 4, Looker Studio, and Tableau. Experienced in improving site traffic, lead conversion, and campaign performance through data-informed strategy and on-brand creative execution. Currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona.
+
+## Experience
+
+### Digital Marketer — Wellness Ranch Therapy
+
+**September 2026–August 2027 · Ontario, California**
+
+- Collaborating with a nonprofit client to improve website performance, SEO, digital visibility, and online conversions.
+- Reviewing previous marketing research and helping prioritize practical, high-impact improvements.
+- Supporting GA4 measurement, KPI development, performance dashboards, and the Google Ad Grants application.
+- Working with a four-person team to present findings and create a sustainable digital marketing plan.
+
+### Graphic Designer — IMI Exhibits
+
+**August 2025–Present · Pomona, California**
+
+- Produced more than 10 client-facing marketing assets, including sales decks, brochures, and email campaigns.
+- Maintained consistent, on-brand messaging to support client engagement.
+- Managed 15 Excel databases containing 100–700 client records each.
+- Streamlined outreach tracking and data organization to support business development.
+
+### Marketing Analytics — Trauma Resource Institute
+
+**September 2025–December 2025 · Claremont, California**
+
+- Assessed performance data from Google Analytics and Looker Studio.
+- Presented findings to marketing leadership using benchmarks across 15 KPIs.
+- Contributed to site design recommendations intended to improve user engagement.
+
+### Graphic Designer — New Filmmakers LA
+
+**May 2022–January 2025 · Los Angeles, California**
+
+- Designed web graphics and digital marketing assets aligned with brand guidelines.
+- Launched social media marketing initiatives that increased engagement by 25%.
+- Redesigned marketing materials for film festival promotions, contributing to a 35% increase in volunteer sign-ups and 22% growth in event attendance.
+- Produced visuals using Adobe Photoshop, Illustrator, and InDesign.
+
+## Education
+
+### Master of Science in Digital Marketing
+
+**Cal Poly Pomona · August 2025–May 2027**
+
+### Bachelor of Arts in Graphic Design
+
+**California State University, Los Angeles · August 2018–May 2022**
+
+## Skills
+
+### Analytics and data
+
+Google Analytics 4, Looker Studio, Tableau, KPI development, traffic analysis, conversion measurement, and survey research.
+
+### Design
+
+Adobe Illustrator, Adobe Photoshop, Adobe InDesign, and Canva.
+
+### Tools and platforms
+
+GitHub, Positron, Quarto, HubSpot, Microsoft Office Suite, Excel, and project management tools.
+

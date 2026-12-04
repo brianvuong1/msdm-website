@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - resume.qmd
+
+website:
+  title: "Brian Vuong | Digital Marketing Portfolio"
+  description: "A professional portfolio of digital marketing, analytics, and design work."
+  navbar:
+    background: "#102a43"
+    foreground: "#ffffff"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: resume.qmd
+        text: Resume
+  page-footer:
+    left: "© 2026 Brian Vuong"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-location: right
+    smooth-scroll: true
+    link-external-newwindow: true
