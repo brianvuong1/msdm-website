@@ -1,0 +1,94 @@
+---
+title: "Marketing Analytics Projects"
+subtitle: "Using evidence to support better marketing decisions"
+---
+
+This page presents projects that demonstrate how I use data, research design, measurement, and visualization to answer marketing questions.
+
+## Project 1: GA4 Website Measurement Framework
+
+### Business question
+
+How can website traffic and user interactions be measured in a way that helps a marketing manager make better decisions?
+
+### Data and source
+
+The project uses Google Analytics 4 data from this portfolio website. It focuses on users, sessions, traffic sources, page views, engagement, and meaningful actions after the website is deployed.
+
+### Measures
+
+- Users and sessions
+- Traffic source and medium
+- Page views
+- Engaged sessions
+- Engagement rate
+- Average engagement time
+- Clicks to important pages
+- Return visits
+
+### Methods
+
+The analysis will use descriptive statistics, traffic-source comparisons, page-performance comparisons, and trend analysis. The results will be interpreted as a baseline because the website is new and the amount of traffic may be limited.
+
+### Expected impact
+
+The analysis will show which pages visitors use, how visitors arrive at the website, and which parts of the portfolio may need clearer navigation or stronger calls to action.
+
+## Project 2: Data Visualization with Tables
+
+### Business question
+
+How can a marketing analyst present exact values and visual patterns in a format that is easy for a decision-maker to understand?
+
+### Data and source
+
+This project uses the `pizzaplace` dataset from the `gt` package. The dataset contains one year of pizza-sales records, including order dates, product names, categories, sizes, and prices.
+
+### Methods
+
+- Data grouping and summarization
+- Descriptive statistics
+- Product and category comparisons
+- Formatted tables
+- Embedded visual summaries
+- Reproducible reporting with Quarto
+
+### Expected impact
+
+The project demonstrates how an analyst can communicate exact values while also making rankings, differences, and trends easy to recognize.
+
+## Project 3: YouGov Consumer Survey Reflection
+
+### Business question
+
+How do survey wording, response options, and attention checks affect the quality of consumer research?
+
+### Data and source
+
+This project is based on a YouGov survey experience and a reflection on the purpose of unusual questions, response choices, and attention checks.
+
+### Methods
+
+- Review of survey-question wording
+- Evaluation of response options
+- Attention-check analysis
+- Consumer perspective analysis
+- Qualitative interpretation of survey design
+
+### Expected impact
+
+The project demonstrates why survey questions should be clear, purposeful, and connected to a research objective. Better survey design can produce more reliable information for marketing decisions.
+
+## Analytics skills demonstrated
+
+These projects demonstrate my ability to:
+
+- Define a marketing question
+- Identify appropriate data sources
+- Select useful metrics
+- Compare groups and categories
+- Summarize data clearly
+- Recognize data limitations
+- Communicate findings to a business audience
+- Create reproducible reports with Quarto
+

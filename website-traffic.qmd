@@ -1,0 +1,68 @@
+---
+title: "Website Traffic Analytics"
+subtitle: "Understanding how visitors use the portfolio website"
+---
+
+Google Analytics 4 is connected to this portfolio website to measure traffic and engagement. This page documents the measurement plan and will be updated as the site collects more data.
+
+## Purpose
+
+The purpose of this analysis is to understand how visitors discover the website, which pages they view, and how they interact with the portfolio content.
+
+Because this is a new website, the first stage of the project is to establish a baseline. Early results should be interpreted carefully because the number of visitors may be small and traffic may not yet represent the full target audience.
+
+## Intended audience
+
+The intended audience is a marketing manager, recruiter, client, or portfolio owner who wants to understand whether a website is reaching visitors and presenting information effectively.
+
+## Key questions
+
+1. How many users visit the website?
+2. How do visitors find the website?
+3. Which pages receive the most views?
+4. How long do visitors stay engaged?
+5. Do visitors move from the Home page to project or Resume pages?
+6. Which pages should be improved based on visitor behavior?
+
+## Key performance indicators
+
+| Category | GA4 metric | What it helps explain |
+|---|---|---|
+| Audience | Users | Number of visitors to the website |
+| Acquisition | Sessions by source and medium | How visitors find the site |
+| Content | Views by page title | Which pages visitors open |
+| Engagement | Engagement rate | Whether sessions show meaningful interaction |
+| Engagement | Average engagement time | How long visitors interact with content |
+| Navigation | Page paths and next pages | How visitors move through the site |
+
+## Measurement plan
+
+The website uses a GA4 web data stream connected to the Netlify URL. GA4 collects basic page and engagement information after the tracking code is included in the rendered website and the updated `_site` folder is deployed.
+
+The first reporting period will be used as a baseline. I will review the data after the website has been available long enough to collect visits and will document the date range used for the analysis.
+
+## Planned analysis
+
+The analysis will include:
+
+- A summary of total users and sessions
+- A comparison of traffic sources
+- A ranking of the most-viewed pages
+- A review of engagement rate and average engagement time
+- A review of navigation between the Home, Digital Marketing, Marketing Analytics, Website Traffic, Presentation, and Resume pages
+- Limitations caused by small sample size or incomplete tracking
+
+## Interpretation and limitations
+
+Website traffic should not be evaluated only by volume. A small number of visitors may still provide useful information about which pages are clear and engaging, while a large number of visitors does not automatically mean the website is achieving its purpose.
+
+The analysis will not claim that one page or channel caused a result without enough evidence. Results may be affected by the website being new, limited promotion, repeated visits by the site owner, and differences between users who arrive from search, direct links, or social sharing.
+
+## Next steps
+
+1. Confirm that the GA4 tag is working in the Realtime report.
+2. Allow the website to collect an initial baseline period.
+3. Review users, sessions, acquisition, page views, and engagement.
+4. Identify pages that need clearer navigation or stronger calls to action.
+5. Update this page with dated findings and screenshots or tables when sufficient data are available.
+

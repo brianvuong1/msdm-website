@@ -1,0 +1,233 @@
+[
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital marketing professional blending a graphic design background with hands-on analytics experience in Google Analytics 4, Looker Studio, and Tableau. Experienced in improving site traffic, lead conversion, and campaign performance through data-informed strategy and on-brand creative execution. Currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona."
+  },
+  {
+    "objectID": "resume.html#professional-summary",
+    "href": "resume.html#professional-summary",
+    "title": "Resume",
+    "section": "",
+    "text": "Digital marketing professional blending a graphic design background with hands-on analytics experience in Google Analytics 4, Looker Studio, and Tableau. Experienced in improving site traffic, lead conversion, and campaign performance through data-informed strategy and on-brand creative execution. Currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona."
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "Experience",
+    "text": "Experience\n\nDigital Marketer — Wellness Ranch Therapy\nSeptember 2026–August 2027 · Ontario, California\n\nCollaborating with a nonprofit client to improve website performance, SEO, digital visibility, and online conversions.\nReviewing previous marketing research and helping prioritize practical, high-impact improvements.\nSupporting GA4 measurement, KPI development, performance dashboards, and the Google Ad Grants application.\nWorking with a four-person team to present findings and create a sustainable digital marketing plan.\n\n\n\nGraphic Designer — IMI Exhibits\nAugust 2025–Present · Pomona, California\n\nProduced more than 10 client-facing marketing assets, including sales decks, brochures, and email campaigns.\nMaintained consistent, on-brand messaging to support client engagement.\nManaged 15 Excel databases containing 100–700 client records each.\nStreamlined outreach tracking and data organization to support business development.\n\n\n\nMarketing Analytics — Trauma Resource Institute\nSeptember 2025–December 2025 · Claremont, California\n\nAssessed performance data from Google Analytics and Looker Studio.\nPresented findings to marketing leadership using benchmarks across 15 KPIs.\nContributed to site design recommendations intended to improve user engagement.\n\n\n\nGraphic Designer — New Filmmakers LA\nMay 2022–January 2025 · Los Angeles, California\n\nDesigned web graphics and digital marketing assets aligned with brand guidelines.\nLaunched social media marketing initiatives that increased engagement by 25%.\nRedesigned marketing materials for film festival promotions, contributing to a 35% increase in volunteer sign-ups and 22% growth in event attendance.\nProduced visuals using Adobe Photoshop, Illustrator, and InDesign."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\nMaster of Science in Digital Marketing\nCal Poly Pomona · August 2025–May 2027\n\n\nBachelor of Arts in Graphic Design\nCalifornia State University, Los Angeles · August 2018–May 2022"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Resume",
+    "section": "Skills",
+    "text": "Skills\n\nAnalytics and data\nGoogle Analytics 4, Looker Studio, Tableau, KPI development, traffic analysis, conversion measurement, and survey research.\n\n\nDesign\nAdobe Illustrator, Adobe Photoshop, Adobe InDesign, and Canva.\n\n\nTools and platforms\nGitHub, Positron, Quarto, HubSpot, Microsoft Office Suite, Excel, and project management tools."
+  },
+  {
+    "objectID": "website-traffic.html",
+    "href": "website-traffic.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Google Analytics 4 is connected to this portfolio website to measure traffic and engagement. This page documents the measurement plan and will be updated as the site collects more data."
+  },
+  {
+    "objectID": "website-traffic.html#purpose",
+    "href": "website-traffic.html#purpose",
+    "title": "Website Traffic Analytics",
+    "section": "Purpose",
+    "text": "Purpose\nThe purpose of this analysis is to understand how visitors discover the website, which pages they view, and how they interact with the portfolio content.\nBecause this is a new website, the first stage of the project is to establish a baseline. Early results should be interpreted carefully because the number of visitors may be small and traffic may not yet represent the full target audience."
+  },
+  {
+    "objectID": "website-traffic.html#intended-audience",
+    "href": "website-traffic.html#intended-audience",
+    "title": "Website Traffic Analytics",
+    "section": "Intended audience",
+    "text": "Intended audience\nThe intended audience is a marketing manager, recruiter, client, or portfolio owner who wants to understand whether a website is reaching visitors and presenting information effectively."
+  },
+  {
+    "objectID": "website-traffic.html#key-questions",
+    "href": "website-traffic.html#key-questions",
+    "title": "Website Traffic Analytics",
+    "section": "Key questions",
+    "text": "Key questions\n\nHow many users visit the website?\nHow do visitors find the website?\nWhich pages receive the most views?\nHow long do visitors stay engaged?\nDo visitors move from the Home page to project or Resume pages?\nWhich pages should be improved based on visitor behavior?"
+  },
+  {
+    "objectID": "website-traffic.html#key-performance-indicators",
+    "href": "website-traffic.html#key-performance-indicators",
+    "title": "Website Traffic Analytics",
+    "section": "Key performance indicators",
+    "text": "Key performance indicators\n\n\n\n\n\n\n\n\nCategory\nGA4 metric\nWhat it helps explain\n\n\n\n\nAudience\nUsers\nNumber of visitors to the website\n\n\nAcquisition\nSessions by source and medium\nHow visitors find the site\n\n\nContent\nViews by page title\nWhich pages visitors open\n\n\nEngagement\nEngagement rate\nWhether sessions show meaningful interaction\n\n\nEngagement\nAverage engagement time\nHow long visitors interact with content\n\n\nNavigation\nPage paths and next pages\nHow visitors move through the site"
+  },
+  {
+    "objectID": "website-traffic.html#measurement-plan",
+    "href": "website-traffic.html#measurement-plan",
+    "title": "Website Traffic Analytics",
+    "section": "Measurement plan",
+    "text": "Measurement plan\nThe website uses a GA4 web data stream connected to the Netlify URL. GA4 collects basic page and engagement information after the tracking code is included in the rendered website and the updated _site folder is deployed.\nThe first reporting period will be used as a baseline. I will review the data after the website has been available long enough to collect visits and will document the date range used for the analysis."
+  },
+  {
+    "objectID": "website-traffic.html#planned-analysis",
+    "href": "website-traffic.html#planned-analysis",
+    "title": "Website Traffic Analytics",
+    "section": "Planned analysis",
+    "text": "Planned analysis\nThe analysis will include:\n\nA summary of total users and sessions\nA comparison of traffic sources\nA ranking of the most-viewed pages\nA review of engagement rate and average engagement time\nA review of navigation between the Home, Digital Marketing, Marketing Analytics, Website Traffic, Presentation, and Resume pages\nLimitations caused by small sample size or incomplete tracking"
+  },
+  {
+    "objectID": "website-traffic.html#interpretation-and-limitations",
+    "href": "website-traffic.html#interpretation-and-limitations",
+    "title": "Website Traffic Analytics",
+    "section": "Interpretation and limitations",
+    "text": "Interpretation and limitations\nWebsite traffic should not be evaluated only by volume. A small number of visitors may still provide useful information about which pages are clear and engaging, while a large number of visitors does not automatically mean the website is achieving its purpose.\nThe analysis will not claim that one page or channel caused a result without enough evidence. Results may be affected by the website being new, limited promotion, repeated visits by the site owner, and differences between users who arrive from search, direct links, or social sharing."
+  },
+  {
+    "objectID": "website-traffic.html#next-steps",
+    "href": "website-traffic.html#next-steps",
+    "title": "Website Traffic Analytics",
+    "section": "Next steps",
+    "text": "Next steps\n\nConfirm that the GA4 tag is working in the Realtime report.\nAllow the website to collect an initial baseline period.\nReview users, sessions, acquisition, page views, and engagement.\nIdentify pages that need clearer navigation or stronger calls to action.\nUpdate this page with dated findings and screenshots or tables when sufficient data are available."
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing Projects",
+    "section": "",
+    "text": "This page presents selected digital marketing projects that demonstrate how I use research, audience insight, strategy, and creative communication to solve marketing problems."
+  },
+  {
+    "objectID": "digital-marketing.html#project-1-wellness-ranch-digital-marketing-optimization",
+    "href": "digital-marketing.html#project-1-wellness-ranch-digital-marketing-optimization",
+    "title": "Digital Marketing Projects",
+    "section": "Project 1: Wellness Ranch Digital Marketing Optimization",
+    "text": "Project 1: Wellness Ranch Digital Marketing Optimization\n\nProject overview\nWellness Ranch Equine Assisted Therapy is a nonprofit organization that provides equine-assisted psychotherapy, wellness education, and community outreach. This project focuses on strengthening the organization’s digital marketing foundation.\n\n\nMarketing problem\nWellness Ranch has a meaningful mission and growing community demand, but its digital presence needs to improve. Potential clients and donors need to be able to find the organization, understand its services, and take meaningful actions on the website.\nThe main marketing challenges are:\n\nLimited search visibility\nTechnical SEO and content opportunities\nIncomplete website conversion measurement\nNeed for stronger local search visibility\nLimited readiness for Google Ad Grants\n\n\n\nAudience\nThe primary audience is the Wellness Ranch director and leadership team. Secondary audiences include potential clients, families, donors, community partners, and future volunteers.\n\n\nStrategy and methods\nThe project uses:\n\nWebsite and SEO audits\nKeyword and content analysis\nLocal SEO review\nWebsite conversion analysis\nGA4 event and KPI planning\nGoogle Search Console review\nGoogle Ad Grants preparation\nPrioritization of practical website improvements\n\n\n\nExpected impact\nThe project is intended to help Wellness Ranch improve its online visibility, understand its website performance, increase meaningful inquiries and donations, and develop a sustainable digital marketing strategy."
+  },
+  {
+    "objectID": "digital-marketing.html#project-2-social-media-opinion-leader-experiment",
+    "href": "digital-marketing.html#project-2-social-media-opinion-leader-experiment",
+    "title": "Digital Marketing Projects",
+    "section": "Project 2: Social Media Opinion Leader Experiment",
+    "text": "Project 2: Social Media Opinion Leader Experiment\n\nProject overview\nThis Qualtrics project examines how different types of social media advertising content may influence consumer responses. Participants are randomly assigned to different advertisement conditions, including a social media review condition and a traditional advertising condition.\n\n\nMarketing problem\nMarketing managers need to know which types of digital messages are more effective for engaging audiences. Review-based content may create a different response than traditional advertising, but the difference needs to be tested rather than assumed.\n\n\nAudience\nThe target audience is a marketing manager or research manager evaluating social media campaigns and digital advertising strategy.\n\n\nStrategy and methods\nThe project uses:\n\nRandom assignment\nQualtrics survey flow\nExperimental conditions\nBranch logic\nSocial media usage measures\nCarry-forward choices\nDescriptive statistics\nComparison of response groups\n\n\n\nExpected impact\nThe results can help marketers evaluate whether social proof, reviews, or traditional advertising messages are more effective for a specific audience. The project also demonstrates how research can support digital campaign decisions."
+  },
+  {
+    "objectID": "digital-marketing.html#project-3-consumer-survey-and-market-research",
+    "href": "digital-marketing.html#project-3-consumer-survey-and-market-research",
+    "title": "Digital Marketing Projects",
+    "section": "Project 3: Consumer Survey and Market Research",
+    "text": "Project 3: Consumer Survey and Market Research\n\nProject overview\nThis project focuses on designing and improving consumer surveys for marketing research. The work includes question wording, response options, survey flow, social media usage measures, and experimental design.\n\n\nMarketing problem\nOrganizations depend on consumer research to understand audiences, but poorly written questions can create confusing or unreliable data. A survey must be clear to respondents and useful for the manager who will make decisions from the results.\n\n\nAudience\nThe target audience is a marketing researcher, brand manager, or client who needs reliable consumer information for a marketing decision.\n\n\nStrategy and methods\nThe project uses:\n\nSurvey-question design\nResponse-option evaluation\nMultiple-response questions\nRandomization\nBranch logic\nCarry-forward choices\nAttention and response-quality considerations\nDescriptive analysis\n\n\n\nExpected impact\nThe project can help organizations collect clearer consumer feedback, improve response quality, and make more informed decisions about products, services, advertising, and communication."
+  },
+  {
+    "objectID": "digital-marketing.html#digital-marketing-skills-demonstrated",
+    "href": "digital-marketing.html#digital-marketing-skills-demonstrated",
+    "title": "Digital Marketing Projects",
+    "section": "Digital marketing skills demonstrated",
+    "text": "Digital marketing skills demonstrated\nThese projects demonstrate my ability to:\n\nIdentify a marketing problem\nDefine a target audience\nConnect research to business decisions\nDesign digital marketing strategies\nUse survey research to understand consumers\nEvaluate website and campaign opportunities\nCommunicate recommendations clearly\nUse quantitative and qualitative evidence to support decisions"
+  },
+  {
+    "objectID": "digital-marketing.html#project-development-goals",
+    "href": "digital-marketing.html#project-development-goals",
+    "title": "Digital Marketing Projects",
+    "section": "Project development goals",
+    "text": "Project development goals\nAs the portfolio develops, I plan to add more work involving SEO, content strategy, digital campaigns, website performance, and audience research. Each new project will include a clear problem, target audience, methods, findings, and expected business impact."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Brian Vuong",
+    "section": "",
+    "text": "Digital Marketing Portfolio\n\n\n\nI am a digital marketing professional who combines a graphic design background with hands-on experience in marketing analytics. I use research, strategy, data, and creative communication to help organizations make better digital decisions.\n\nView my resume Contact me\n\n\n\n\nBV Digital marketingand analytics"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Brian Vuong",
+    "section": "About me",
+    "text": "About me\nMy work sits at the intersection of creative communication and measurable performance. I enjoy translating complex information into useful stories, building organized digital experiences, and helping mission-driven teams understand what their marketing data means.\nI am currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona. My academic and professional work includes SEO, Google Analytics 4, website performance, survey research, data visualization, digital campaigns, and brand design."
+  },
+  {
+    "objectID": "index.html#career-aspirations",
+    "href": "index.html#career-aspirations",
+    "title": "Brian Vuong",
+    "section": "Career aspirations",
+    "text": "Career aspirations\nMy goal is to build a career in digital marketing where strategy, analytics, and visual storytelling work together. I am especially interested in marketing analytics, digital strategy, SEO, and creative roles that use data to improve audience experiences and business outcomes."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Brian Vuong",
+    "section": "Skills",
+    "text": "Skills\n\n\nMarketing analytics\nGoogle Analytics 4, Looker Studio, Tableau, KPI development, traffic analysis, conversion measurement, and survey research.\n\n\nDigital marketing\nSEO, digital campaigns, content planning, audience insights, website performance, and project management.\n\n\nCreative design\nAdobe Illustrator, Adobe Photoshop, Adobe InDesign, Canva, visual communication, and brand consistency."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Brian Vuong",
+    "section": "Education",
+    "text": "Education\nM.S. Digital Marketing — Cal Poly Pomona\n2025–2027\nB.A. Graphic Design — California State University, Los Angeles\n2018–2022"
+  },
+  {
+    "objectID": "index.html#professional-experience",
+    "href": "index.html#professional-experience",
+    "title": "Brian Vuong",
+    "section": "Professional experience",
+    "text": "Professional experience\n\n\n\n\n\n\n\n\nRole\nOrganization\nPrimary focus\n\n\n\n\nDigital Marketer\nWellness Ranch Therapy\nSEO, GA4, KPIs, dashboards, and Google Ad Grants readiness\n\n\nGraphic Designer\nIMI Exhibits\nMarketing assets, sales materials, and outreach databases\n\n\nMarketing Analytics\nTrauma Resource Institute\nAnalytics reporting and website optimization\n\n\nGraphic Designer\nNew Filmmakers LA\nBrand design, social media, and event promotion\n\n\n\n\nPortfolio direction\nThis portfolio will bring together my digital marketing projects, marketing analytics work, website traffic analysis, and presentation materials in one professional space."
+  },
+  {
+    "objectID": "marketing-analytics.html",
+    "href": "marketing-analytics.html",
+    "title": "Marketing Analytics Projects",
+    "section": "",
+    "text": "This page presents projects that demonstrate how I use data, research design, measurement, and visualization to answer marketing questions."
+  },
+  {
+    "objectID": "marketing-analytics.html#project-1-ga4-website-measurement-framework",
+    "href": "marketing-analytics.html#project-1-ga4-website-measurement-framework",
+    "title": "Marketing Analytics Projects",
+    "section": "Project 1: GA4 Website Measurement Framework",
+    "text": "Project 1: GA4 Website Measurement Framework\n\nBusiness question\nHow can website traffic and user interactions be measured in a way that helps a marketing manager make better decisions?\n\n\nData and source\nThe project uses Google Analytics 4 data from this portfolio website. It focuses on users, sessions, traffic sources, page views, engagement, and meaningful actions after the website is deployed.\n\n\nMeasures\n\nUsers and sessions\nTraffic source and medium\nPage views\nEngaged sessions\nEngagement rate\nAverage engagement time\nClicks to important pages\nReturn visits\n\n\n\nMethods\nThe analysis will use descriptive statistics, traffic-source comparisons, page-performance comparisons, and trend analysis. The results will be interpreted as a baseline because the website is new and the amount of traffic may be limited.\n\n\nExpected impact\nThe analysis will show which pages visitors use, how visitors arrive at the website, and which parts of the portfolio may need clearer navigation or stronger calls to action."
+  },
+  {
+    "objectID": "marketing-analytics.html#project-2-data-visualization-with-tables",
+    "href": "marketing-analytics.html#project-2-data-visualization-with-tables",
+    "title": "Marketing Analytics Projects",
+    "section": "Project 2: Data Visualization with Tables",
+    "text": "Project 2: Data Visualization with Tables\n\nBusiness question\nHow can a marketing analyst present exact values and visual patterns in a format that is easy for a decision-maker to understand?\n\n\nData and source\nThis project uses the pizzaplace dataset from the gt package. The dataset contains one year of pizza-sales records, including order dates, product names, categories, sizes, and prices.\n\n\nMethods\n\nData grouping and summarization\nDescriptive statistics\nProduct and category comparisons\nFormatted tables\nEmbedded visual summaries\nReproducible reporting with Quarto\n\n\n\nExpected impact\nThe project demonstrates how an analyst can communicate exact values while also making rankings, differences, and trends easy to recognize."
+  },
+  {
+    "objectID": "marketing-analytics.html#project-3-yougov-consumer-survey-reflection",
+    "href": "marketing-analytics.html#project-3-yougov-consumer-survey-reflection",
+    "title": "Marketing Analytics Projects",
+    "section": "Project 3: YouGov Consumer Survey Reflection",
+    "text": "Project 3: YouGov Consumer Survey Reflection\n\nBusiness question\nHow do survey wording, response options, and attention checks affect the quality of consumer research?\n\n\nData and source\nThis project is based on a YouGov survey experience and a reflection on the purpose of unusual questions, response choices, and attention checks.\n\n\nMethods\n\nReview of survey-question wording\nEvaluation of response options\nAttention-check analysis\nConsumer perspective analysis\nQualitative interpretation of survey design\n\n\n\nExpected impact\nThe project demonstrates why survey questions should be clear, purposeful, and connected to a research objective. Better survey design can produce more reliable information for marketing decisions."
+  },
+  {
+    "objectID": "marketing-analytics.html#analytics-skills-demonstrated",
+    "href": "marketing-analytics.html#analytics-skills-demonstrated",
+    "title": "Marketing Analytics Projects",
+    "section": "Analytics skills demonstrated",
+    "text": "Analytics skills demonstrated\nThese projects demonstrate my ability to:\n\nDefine a marketing question\nIdentify appropriate data sources\nSelect useful metrics\nCompare groups and categories\nSummarize data clearly\nRecognize data limitations\nCommunicate findings to a business audience\nCreate reproducible reports with Quarto"
+  },
+  {
+    "objectID": "presentation.html#brian-vuong",
+    "href": "presentation.html#brian-vuong",
+    "title": "Digital Marketing Portfolio Presentation",
+    "section": "Brian Vuong",
+    "text": "Brian Vuong\nDigital marketing, analytics, and brand design"
+  },
+  {
+    "objectID": "presentation.html#wellness-ranch-digital-marketing-optimization",
+    "href": "presentation.html#wellness-ranch-digital-marketing-optimization",
+    "title": "Digital Marketing Portfolio Presentation",
+    "section": "Wellness Ranch Digital Marketing Optimization",
+    "text": "Wellness Ranch Digital Marketing Optimization\nThe project focuses on:\n\nSEO and search visibility\nWebsite performance\nGA4 measurement\nMeaningful inquiries and donations\nGoogle Ad Grants readiness"
+  }
+]

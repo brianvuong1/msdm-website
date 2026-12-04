@@ -1,0 +1,95 @@
+---
+title: "Digital Marketing Portfolio Presentation"
+subtitle: "Marketing analytics and digital strategy"
+author: "Brian Vuong"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    footer: "Brian Vuong | Digital Marketing Portfolio"
+---
+
+# Digital Marketing Portfolio
+
+## Brian Vuong
+
+Digital marketing, analytics, and brand design
+
+---
+
+# Portfolio purpose
+
+- Present digital marketing and analytics projects
+- Connect research to business decisions
+- Show how Quarto supports reproducible communication
+- Create a professional resource for recruiters, clients, and instructors
+
+---
+
+# Website structure
+
+- Home
+- Digital Marketing
+- Marketing Analytics
+- Website Traffic Analytics
+- Reveal.js Presentation
+- Resume
+
+---
+
+# Featured project
+
+## Wellness Ranch Digital Marketing Optimization
+
+The project focuses on:
+
+- SEO and search visibility
+- Website performance
+- GA4 measurement
+- Meaningful inquiries and donations
+- Google Ad Grants readiness
+
+---
+
+# Analytics approach
+
+1. Define the business question
+2. Identify the data source
+3. Select meaningful KPIs
+4. Analyze patterns and comparisons
+5. Communicate limitations
+6. Recommend practical next steps
+
+---
+
+# Website traffic analytics
+
+GA4 will be used to examine:
+
+- Users and sessions
+- Traffic sources
+- Page views
+- Engagement rate
+- Average engagement time
+- Navigation across portfolio pages
+
+The first reporting period will establish a baseline for future improvement.
+
+---
+
+# Design philosophy
+
+- Clear hierarchy
+- Consistent color and typography
+- Short sections that are easy to scan
+- Accessible contrast and readable spacing
+- Evidence connected to a practical decision
+
+---
+
+# Closing
+
+This portfolio brings together creative communication, digital marketing strategy, and measurable analytics work.
+
+Thank you.

@@ -1,0 +1,157 @@
+:root {
+  --ink: #102a43;
+  --muted: #52606d;
+  --accent: #d97706;
+  --accent-light: #fff3df;
+  --paper: #f7f9fc;
+  --line: #d9e2ec;
+  --radius: 18px;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, .9) !important;
+}
+
+h1, h2, h3 {
+  color: var(--ink);
+  letter-spacing: -.02em;
+}
+
+h1 {
+  font-weight: 800;
+}
+
+.eyebrow {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-size: .78rem;
+  font-weight: 800;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(230px, .8fr);
+  gap: 4rem;
+  align-items: center;
+  max-width: 1100px;
+  margin: 2rem auto 4rem;
+  padding: 3rem 0;
+}
+
+.hero h1 {
+  font-size: clamp(2.7rem, 6vw, 5.6rem);
+  line-height: .98;
+  margin: .7rem 0 1.4rem;
+}
+
+.hero-copy {
+  max-width: 720px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: .8rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: .8rem 1.1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-secondary {
+  border: 1px solid var(--ink);
+  color: var(--ink);
+}
+
+.monogram {
+  aspect-ratio: 1;
+  max-width: 330px;
+  margin: auto;
+  border-radius: 32% 68% 58% 42% / 43% 44% 56% 57%;
+  background: linear-gradient(145deg, #bcccdc, #486581);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 18px 18px 0 var(--accent-light);
+  text-align: center;
+}
+
+.monogram span {
+  font-size: 5rem;
+  font-weight: 800;
+  letter-spacing: -.08em;
+}
+
+.monogram small {
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: .7rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 3rem;
+}
+
+.skill-card {
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: white;
+}
+
+.skill-card h3 {
+  margin-top: 0;
+  font-size: 1.15rem;
+}
+
+.closing-note {
+  margin: 4rem 0 2rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+}
+
+table {
+  background: white;
+}
+
+@media (max-width: 720px) {
+  .hero,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    gap: 2rem;
+    padding-top: 1rem;
+  }
+
+  .monogram {
+    max-width: 220px;
+  }
+}

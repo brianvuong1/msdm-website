@@ -4,11 +4,15 @@ project:
   render:
     - index.qmd
     - digital-marketing.qmd
+    - marketing-analytics.qmd
+    - website-traffic.qmd
+    - presentation.qmd
     - resume.qmd
 
 website:
   title: "Brian Vuong | Digital Marketing Portfolio"
   description: "A professional portfolio of digital marketing, analytics, and design work."
+  google-analytics: "G-MQN1G6ED3D"
   navbar:
     background: "#102a43"
     foreground: "#ffffff"
@@ -17,6 +21,12 @@ website:
         text: Home
       - href: digital-marketing.qmd
         text: Digital Marketing
+      - href: marketing-analytics.qmd
+        text: Marketing Analytics
+      - href: website-traffic.qmd
+        text: Website Traffic
+      - href: presentation.qmd
+        text: Presentation
       - href: resume.qmd
         text: Resume
   page-footer:
