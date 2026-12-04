@@ -1,9 +1,0 @@
----
-title: "Project Links"
-author: "Brian Vuong"
-date: "2026-12-04"
-format: html
----
-
-- [Website](https://fabulous-naiad-64bd37.netlify.app)
-- [GitHub Repository](https://github.com/brianvuong1/msdm-website)
