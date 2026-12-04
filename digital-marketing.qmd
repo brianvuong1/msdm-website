@@ -1,0 +1,124 @@
+---
+title: "Digital Marketing Projects"
+subtitle: "Research, strategy, and creative communication"
+---
+
+This page presents selected digital marketing projects that demonstrate how I use research, audience insight, strategy, and creative communication to solve marketing problems.
+
+## Project 1: Wellness Ranch Digital Marketing Optimization
+
+### Project overview
+
+Wellness Ranch Equine Assisted Therapy is a nonprofit organization that provides equine-assisted psychotherapy, wellness education, and community outreach. This project focuses on strengthening the organization’s digital marketing foundation.
+
+### Marketing problem
+
+Wellness Ranch has a meaningful mission and growing community demand, but its digital presence needs to improve. Potential clients and donors need to be able to find the organization, understand its services, and take meaningful actions on the website.
+
+The main marketing challenges are:
+
+- Limited search visibility
+- Technical SEO and content opportunities
+- Incomplete website conversion measurement
+- Need for stronger local search visibility
+- Limited readiness for Google Ad Grants
+
+### Audience
+
+The primary audience is the Wellness Ranch director and leadership team. Secondary audiences include potential clients, families, donors, community partners, and future volunteers.
+
+### Strategy and methods
+
+The project uses:
+
+- Website and SEO audits
+- Keyword and content analysis
+- Local SEO review
+- Website conversion analysis
+- GA4 event and KPI planning
+- Google Search Console review
+- Google Ad Grants preparation
+- Prioritization of practical website improvements
+
+### Expected impact
+
+The project is intended to help Wellness Ranch improve its online visibility, understand its website performance, increase meaningful inquiries and donations, and develop a sustainable digital marketing strategy.
+
+## Project 2: Social Media Opinion Leader Experiment
+
+### Project overview
+
+This Qualtrics project examines how different types of social media advertising content may influence consumer responses. Participants are randomly assigned to different advertisement conditions, including a social media review condition and a traditional advertising condition.
+
+### Marketing problem
+
+Marketing managers need to know which types of digital messages are more effective for engaging audiences. Review-based content may create a different response than traditional advertising, but the difference needs to be tested rather than assumed.
+
+### Audience
+
+The target audience is a marketing manager or research manager evaluating social media campaigns and digital advertising strategy.
+
+### Strategy and methods
+
+The project uses:
+
+- Random assignment
+- Qualtrics survey flow
+- Experimental conditions
+- Branch logic
+- Social media usage measures
+- Carry-forward choices
+- Descriptive statistics
+- Comparison of response groups
+
+### Expected impact
+
+The results can help marketers evaluate whether social proof, reviews, or traditional advertising messages are more effective for a specific audience. The project also demonstrates how research can support digital campaign decisions.
+
+## Project 3: Consumer Survey and Market Research
+
+### Project overview
+
+This project focuses on designing and improving consumer surveys for marketing research. The work includes question wording, response options, survey flow, social media usage measures, and experimental design.
+
+### Marketing problem
+
+Organizations depend on consumer research to understand audiences, but poorly written questions can create confusing or unreliable data. A survey must be clear to respondents and useful for the manager who will make decisions from the results.
+
+### Audience
+
+The target audience is a marketing researcher, brand manager, or client who needs reliable consumer information for a marketing decision.
+
+### Strategy and methods
+
+The project uses:
+
+- Survey-question design
+- Response-option evaluation
+- Multiple-response questions
+- Randomization
+- Branch logic
+- Carry-forward choices
+- Attention and response-quality considerations
+- Descriptive analysis
+
+### Expected impact
+
+The project can help organizations collect clearer consumer feedback, improve response quality, and make more informed decisions about products, services, advertising, and communication.
+
+## Digital marketing skills demonstrated
+
+These projects demonstrate my ability to:
+
+- Identify a marketing problem
+- Define a target audience
+- Connect research to business decisions
+- Design digital marketing strategies
+- Use survey research to understand consumers
+- Evaluate website and campaign opportunities
+- Communicate recommendations clearly
+- Use quantitative and qualitative evidence to support decisions
+
+## Project development goals
+
+As the portfolio develops, I plan to add more work involving SEO, content strategy, digital campaigns, website performance, and audience research. Each new project will include a clear problem, target audience, methods, findings, and expected business impact.
