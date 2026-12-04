@@ -14,8 +14,8 @@ website:
   description: "A professional portfolio of digital marketing, analytics, and design work."
   google-analytics: "G-MQN1G6ED3D"
   navbar:
-    background: "#102a43"
-    foreground: "#ffffff"
+    background: "#f7f5ef"
+    foreground: "#173b32"
     left:
       - href: index.qmd
         text: Home
